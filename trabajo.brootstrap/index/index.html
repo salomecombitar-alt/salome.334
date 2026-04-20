@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pagina Personal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            scroll-behavior: smooth;
+            background: #f4f6f9;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(90deg, #ff6a88, #6a82fb);
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: bold;
+        }
+
+        .nav-link:hover {
+            color: #ffd700 !important;
+        }
+
+        /* HEADER */
+        header {
+            background: url('../boostrap.sam/img.3.jpeg') center/cover no-repeat;
+            height: 100vh;
+            color: white;
+        }
+
+        header .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        /* TITULOS */
+        h1 {
+            color: #6a82fb;
+        }
+
+        h2 {
+            color: #ff6a88;
+            font-weight: bold;
+        }
+
+        /* IMAGEN */
+        img {
+            border-radius: 15px;
+        }
+
+        /* CARDS */
+        .card {
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+
+</head>
+
+<body>
+    </head>
+
+    <body>
+
+        <nav class="navbar navbar-expand-lg fixed-top">
+            <div class="container">
+                <a class="navbar-brand text-white fw-bold" href="#">Mi Mundo</a>
+
+                <button class="navbar-toggler bg-light" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto text-center">
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre mí</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#recuerdos">Recuerdos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#familia"> Familia y amigos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#familia-suenos">Mis sueños </a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+
+        <section id="sobre" class="container py-5">
+
+            <hr>
+
+            <h1 class="text-center fw-bold">Mi Página Personal</h1>
+            <p class="text-center text-muted">Conoce más sobre mí</p>
+            <hr class="w-50 mx-auto">
+            <div class="row align-items-center">
+
+                <div class="col-md-8">
+                    <p>
+                        Soy Salomé, tengo 16 años, naci el 1 de Julio del año 2009, he vivido desde pequeña en aranjuez.
+                        Me gusta la música, salir con mis amigos, salir con amigos y pasear.
+                        Mi familia es lo má importante para mí, sobre todas las cosas.
+                        Me encntan los animales, soy divertida, empatica, amorosa, amable, buena amiga, honesta y un
+                        POCO nada más de malgeniada.
+                        Me gustaría viajar a Londres y París principalmente y después mirar que más.
+                        Mi colores favoritos son el rojo, negro y blanco.
+                        Mi comida favorita son los espaguetis con atún.
+
+                    </p>
+                </div>
+
+                <div class="col-md-4 text-center">
+                    <img src="../img/img.1.jpg" class="img-fluid shadow">
+                </div>
+
+            </div>
+            <section id="familia-suenos" class="container py-5">
+
+                <h2 class="text-center mb-5">Mis sueños </h2>
+
+                <div class="row g-4">
+
+
+                    <div class="col-md-6">
+                        <div class="card shadow h-100 text-center p-3">
+                            <img src="../img/img.8.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h4 class="card-title">Trabajo</h4>
+                                <p>Quiero ser veterinaria profesional.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card shadow h-100 text-center p-3">
+                            <img src="../img/img.9.avif" class="card-img-top">
+                            <div class="card-body">
+                                <h4 class="card-title">Londres</h4>
+                                <p>Ahnelo viajar a Londres y quedar vario tiempo</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card shadow h-100 text-center p-3">
+                            <img src="../img/img.10.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h4 class="card-title">Casa</h4>
+                                <p>Quisiera vivi ahí, porque es más comoda y mucha tranquilidad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                <div class="col-md-6">
+                    <div class="card shadow h-100 text-center p-3">
+                        <img src="../img/img.11.webp" class="card-img-top">
+                        <div class="card-body">
+                            <h4 class="card-title">París</h4>
+                            <p>Ahnelo viajar acá a conocer y recorrer todo con mi novio.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section id="familia" class="container py-5">
+
+
+
+                <h2 class="text-center mb-5">Mi Familia y amigos</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card shadow h-80 text-center p-3">
+                            <img src="../img/img.12.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mi Mamá</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card shadow h-70 text-center p-3">
+                            <img src="../img/img.13.jpg" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mi Papá</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card shadow h-70 text-center p-3">
+                            <img src="../img/img.16.JPG" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mis abuelos</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card shadow h-90 text-center p-3">
+                            <img src="../img/img.17.JPG" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mejor amiga</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card shadow h-90 text-center p-3">
+                            <img src="../img/img.14.JPG" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mejor amigo</h5>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card shadow h-90 text-center p-3">
+                            <img src="../img/img.15.JPG" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title">Mi combito</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section id="recuerdos" class="py-5 bg-light">
+                <div class="container">
+                    <h2 class="text-center mb-4">Momentos especiales</h2>
+
+                    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner rounded shadow">
+
+                            <div class="carousel-item active">
+                                <img src="../img/img.2.jpg" class="d-block w-100">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="../img/img.3.jpg" class="d-block w-100">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="../img/img.5.jpg" class="d-block w-100">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="../img/img.6.JPG" class="d-block w-100">
+                            </div>
+
+                            <div class="carousel-item">
+                                <img src="../img/img.7.JPG" class="d-block w-100">
+                            </div>
+                        </div>
+
+                        <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+
+                    </div>
+                </div>
+            </section>
+
+
+            <footer class="text-center text-white p-3" style="background:#6a82fb;">
+            </footer>
+
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    </body>
+
+</html>
